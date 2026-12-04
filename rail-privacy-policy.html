@@ -17,7 +17,7 @@
 </head>
 <body>
 <h1>Privacy Policy for Rail</h1>
-<p class="updated">Last updated: 17 November 2026</p>
+<p class="updated">Last updated: 5 December 2026</p>
 
 <h2>Introduction</h2>
 <p>Rail is a closet and outfit planner for iPhone, made by Prabhakaran. This policy explains what information Rail uses, where it goes and what choices you have. Rail does not require you to sign up, and it does not show ads or sell your data.</p>
@@ -25,7 +25,13 @@
 <h2>Information Collection and Use</h2>
 
 <h3>Your closet, on your device</h3>
-<p>The photos you add, the cutouts Rail makes, your outfits, tags, what you've worn and what's in the wash are stored on your iPhone. Cutting clothes out of photos happens on your device. We do not upload your closet to a server run by us.</p>
+<p>The photos you add, the cutouts Rail makes, your outfits, tags, what you've worn and what's in the wash are stored on your iPhone. Cutting clothes out of photos happens on your device. Your photos are never uploaded for this. If you use the AI stylist or Clean up photo (both optional, described below), only the specific information described in those sections leaves your device.</p>
+
+<h3>AI stylist (optional)</h3>
+<p>The Stylist tab can answer questions about your own closet, such as what to wear tomorrow or what is off in an outfit. When <strong>Stylist answers with AI</strong> is on, Rail sends the following to our server each time you ask: your question, the last few messages of the chat, which pieces you attached, today's date, the weather summary and occasion if Rail has them, and a text list of your clothes (each piece's name, type, colour, pattern, occasions, and whether it is clean). No photos and no faces are sent.</p>
+<p>Our server passes that text to an AI model through <strong>OpenRouter</strong> (openrouter.ai), which routes it to Anthropic's Claude, to write the answer. The answer comes back to your iPhone. Our server does not save your question, the chat or your clothes list. It records only that a question was asked, so it can apply the daily limit: the date, the kind of answer (answer, small talk or follow-up), the size of the request and its cost. If a request fails, the log keeps a short error code and never the text. To make repeat questions faster, the request's fixed instructions and clothes list are marked so the AI provider may hold them briefly for reuse; the provider handles them under its own terms, and we do not control how long.</p>
+<p>You choose whether to use AI answers the first time you ask. Turn them off any time in Settings (the &hellip; menu on Today) with <strong>Stylist answers with AI</strong>. With it off, the stylist answers on your iPhone and your question and clothes list are not sent.</p>
+<p>Whether or not AI answers are on, when you open the Stylist Rail tells our server it opened and sends the date your closet started (the date of your oldest piece). The server uses it only to work out whether you get the 30 day free period, and does not keep it.</p>
 
 <h3>iCloud Sync</h3>
 <p>Rail can keep your closet in sync across your devices using Apple's iCloud (CloudKit), in your own private iCloud database. We cannot see that data. Turning off iCloud for Rail in iOS Settings stops further syncing; it does not necessarily remove data already stored in your iCloud account.</p>
@@ -36,7 +42,8 @@
 <p>Before sending, Rail cuts the garment out of your photo. Try not to include faces or other people in photos you send for Clean up photo.</p>
 
 <h3>Anonymous Account and Purchases</h3>
-<p>To keep your cleanup balance, Rail creates an anonymous account identifier on your device. It is not linked to your name, email or Apple ID. Cleanup packs are bought through Apple's App Store. Our server checks each purchase with Apple before adding photos to your balance. We do not receive your payment card details.</p>
+<p>To keep your cleanup balance and your stylist access, Rail creates an anonymous account identifier on your device. It is not linked to your name, email or Apple ID. Cleanup packs and Closet Pro are bought through Apple's App Store, and Apple handles the payment. Our server checks each pack purchase with Apple before adding photos to your balance. We do not receive your payment card details.</p>
+<p>Closet Pro is an optional subscription that keeps the AI stylist available every day. When you subscribe or restore a purchase, Rail sends Apple's signed transaction to our server, which checks it with Apple's keys to confirm Pro. For each subscription we keep the product, Apple's original transaction ID, when it expires, whether it was refunded, and which anonymous accounts it has been confirmed on (up to five of your installs). Apple also tells our server when a subscription renews, expires or is refunded. The first time you open the Stylist after updating from an earlier version, Rail starts a 30 day period of free access and we keep the date it ends. Without Closet Pro, Rail counts how many stylist questions an account has asked so the free allowance can be applied.</p>
 
 <h3>Location and Weather</h3>
 <p>If you allow it, Rail uses your approximate location about once a day to get the forecast from Apple Weather (WeatherKit) and pick clothes for it. Rail does not send your location to our server or keep a location history.</p>
@@ -54,12 +61,12 @@
 <p>Rail does not include third-party advertising or analytics. We use these services to run the app:</p>
 <ul>
   <li>Apple: iCloud, App Store purchases, WeatherKit, notifications and diagnostics</li>
-  <li>Supabase: hosts our server and stores your anonymous cleanup balance and finished clean photos</li>
-  <li>OpenRouter and the AI model provider it routes to: clean up photos you choose to send</li>
+  <li>Supabase: hosts our server and stores your anonymous account, cleanup balance and finished clean photos, stylist question counts and Closet Pro subscription status</li>
+  <li>OpenRouter and the AI model providers it routes to (Anthropic's Claude for the stylist): clean up photos you choose to send, and write stylist answers from the text described above</li>
 </ul>
 
 <h2>Deleting Your Data</h2>
-<p>Deleting Rail removes the data stored on your device. To delete data synced to iCloud, go to iOS Settings &gt; [your name] &gt; iCloud &gt; Manage Storage. To delete your cleanup balance and any clean photos stored on our server, email us from the app's Settings or at the address below and we will remove them.</p>
+<p>Deleting Rail removes the data stored on your device. To delete data synced to iCloud, go to iOS Settings &gt; [your name] &gt; iCloud &gt; Manage Storage. To delete your anonymous account and what is stored on our server (your cleanup balance, any clean photos, stylist question counts and Closet Pro records), email us from the app's Settings or at the address below and we will remove them. Deleting your server records does not cancel a subscription; cancel Closet Pro in iOS Settings &gt; [your name] &gt; Subscriptions.</p>
 
 <h2>Children's Privacy</h2>
 <p>Rail is a general app and is not directed at children under 13. We do not knowingly collect personal information from children.</p>
