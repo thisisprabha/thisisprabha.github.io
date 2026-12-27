@@ -1,6 +1,6 @@
-# Rail: Closet & Outfit Planner
+# What to Wear: My Closet (formerly Rail)
 
-> Rail looks in your closet every morning and tells you what to wear, from the clothes you own, the weather and where you're headed.
+> What to Wear looks in your closet every morning and tells you what to wear, from the clothes you own, the weather and where you're headed.
 
 - Platform: iPhone
 - App Store: https://apps.apple.com/app/id6793017713
