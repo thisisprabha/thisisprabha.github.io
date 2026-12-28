@@ -43,7 +43,6 @@ a{color:var(--kaavi)} img{display:block;max-width:100%;height:auto}
 
 .nb{white-space:nowrap}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-s{text-decoration-thickness:2px}
 .buy:active{transform:scale(.98)}
 @media(hover:hover){.buy:hover{background:#FFC739}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -53,7 +52,7 @@ s{text-decoration-thickness:2px}
 
 <style>
 .hero{display:grid;background:var(--oxide);color:#FFF6EC;position:relative}
-.step{position:relative;overflow:hidden;height:clamp(190px,35svh,340px);background:#4a130c;cursor:pointer;border:0;padding:0;width:100%;display:block;font:inherit;color:inherit}
+.step{position:relative;overflow:hidden;height:250px;height:clamp(190px,35svh,340px);background:#4a130c;cursor:pointer;border:0;padding:0;width:100%;display:block;font:inherit;color:inherit}
 .step>img.f{position:absolute;left:0;top:calc(var(--up)*-1);width:100%;height:calc(100% + var(--up));object-fit:cover;object-position:50% 0;--up:0px}
 .step canvas{position:absolute;inset:0;width:100%;height:100%}
 .step .hand{position:absolute;left:0;top:0;max-width:none;opacity:0;transition:opacity .5s;filter:drop-shadow(8px 12px 8px rgba(30,4,0,.5));will-change:transform}
@@ -64,7 +63,7 @@ s{text-decoration-thickness:2px}
 .say{padding:18px 20px 26px}
 .say h1{font-size:clamp(24px,7.9vw,42px);line-height:1.2;color:#FFF6EC}
 .say p{font-size:17px;line-height:1.5;margin:8px 0 12px;max-width:40ch}
-.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px;line-height:1.2;margin-bottom:12px}
+.say .intro,.last .intro{margin:0 0 8px;font-size:17px;font-weight:600;color:var(--manjal)}
 .price b{font:400 38px/1.1 Tiro,serif;color:var(--manjal)}.price s{font-size:23px;opacity:.82}.price span.offer{font-size:16px}
 .go{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px}
 .go a:not(.buy){color:#FFF6EC;font-weight:600;padding:10px 0;text-underline-offset:5px}
@@ -73,7 +72,7 @@ s{text-decoration-thickness:2px}
 .gift u{text-underline-offset:4px}
 @media(max-width:699px){.step>img.f{--up:44px}}
 @media(max-width:350px){.gift img:nth-child(2){display:none}.lang button{padding:0 11px}}
-@media(min-width:700px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(86svh,780px)}.step{order:2;height:auto;min-height:min(520px,86svh)}.say{align-self:center;padding:36px clamp(24px,4.4vw,72px);justify-self:end;max-width:640px}.say h1{font-size:clamp(26px,3.75vw,56px)}.say p{font-size:clamp(17px,1.7vw,21px);margin:14px 0 18px}.price{margin-bottom:18px}.price b{font-size:clamp(40px,4.4vw,56px)}.price s{font-size:clamp(23px,2.4vw,30px)}.gift{margin-bottom:22px;padding:14px 0;font-size:17px}}
+@media(min-width:700px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(86svh,780px)}.step{order:2;height:auto;min-height:min(520px,86svh)}.say{align-self:center;padding:36px clamp(24px,4.4vw,72px);justify-self:end;max-width:640px}.say h1{font-size:clamp(26px,3.75vw,56px)}.say p{font-size:clamp(17px,1.7vw,21px);margin:14px 0 18px}.gift{margin-bottom:22px;padding:14px 0;font-size:17px}}
 </style>
 <header class="hero">
   <button class="step" id="floor" aria-label="Rice flour kolam at a doorstep. Tap to draw another one.">
@@ -86,9 +85,9 @@ s{text-decoration-thickness:2px}
   <div class="say">
     <h1><span class="ta" lang="ta">100 சிக்கு கோலம்,<br>ஸ்டெப் பை ஸ்டெப்</span><span class="en" lang="en">100 sikku kolams,<br>step by step</span></h1>
     <p><span class="ta" lang="ta">2×2 புள்ளில ஆரம்பிச்சு 7×7 வரைக்கும். போன்ல பார்த்துட்டே போடலாம்.</span><span class="en" lang="en">From a 2×2 up to a 7×7. Look at your phone and draw along.</span></p>
-    <div class="price"><s class="offer"><span class="vh">Regular price </span>₹499</s><b><span class="pnow">₹299</span></b><span class="offer"><span class="ta" lang="ta">பொங்கல் ஆஃபர், ஜனவரி 15 வரை</span><span class="en" lang="en">Pongal offer, until 15 January</span></span></div>
     <a class="gift" href="#gifts"><i><img src="kolam/wallpapers/thumb-lotus-lamp.webp" alt=""><img src="kolam/wallpapers/thumb-paddy-tulsi.webp" alt=""><img src="kolam/wallpapers/thumb-mango-leaves.webp" alt=""><img class="k" src="kolam/stickers/kaalai-vanakkam.webp" alt=""></i><u><span class="ta" lang="ta">+ 5 வால்பேப்பர், 8 ஸ்டிக்கர் ஃப்ரீ</span><span class="en" lang="en">+ 5 wallpapers and 8 stickers, free</span></u></a>
-    <div class="go"><a class="buy" id="buy1" href="https://rzp.io/rzp/ekHZ5Bqs"><span class="ta" lang="ta">புக் வாங்குங்க</span><span class="en" lang="en">Buy the ebook</span></a><a href="#free"><span class="ta" lang="ta">10 கோலம் ஃப்ரீயா பாருங்க</span><span class="en" lang="en">Try 10 kolams free</span></a></div>
+    <p class="intro"><span class="ta" lang="ta">அறிமுக ஆஃபர் விலை</span><span class="en" lang="en">Introductory offer price</span></p>
+    <div class="go"><a class="buy" id="buy1" href="https://rzp.io/rzp/ekHZ5Bqs"><span class="ta" lang="ta"><span class="pnow">₹299</span>-க்கு புக் வாங்குங்க</span><span class="en" lang="en">Buy the ebook, <span class="pnow">₹299</span></span></a><a href="#free"><span class="ta" lang="ta">10 கோலம் ஃப்ரீயா பாருங்க</span><span class="en" lang="en">Try 10 kolams free</span></a></div>
   </div>
 </header>
 <div class="kaavi" role="presentation"></div>
@@ -101,13 +100,13 @@ s{text-decoration-thickness:2px}
 .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--rule)}
 .tabs button{min-height:52px;border:0;background:none;font:inherit;font-size:16px;line-height:1.25;color:var(--soft);cursor:pointer;border-bottom:3px solid transparent;padding:6px 2px}
 .tabs button[aria-pressed=true]{color:var(--kaavi);font-weight:600;border-color:var(--kaavi)}
-#page{display:block;width:100%;aspect-ratio:1/.92}
+.sheet{position:relative;height:0;padding-bottom:92%}#page{position:absolute;left:0;top:0;width:100%;height:100%}
 .ctl{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:center}
 .ctl button{min-height:50px;border-radius:6px;border:1.5px solid var(--kaavi);background:none;color:var(--kaavi);font:600 17px/1 Mukta,sans-serif;cursor:pointer;padding:0 18px}
 .ctl button:first-child{padding:0}.ctl button:disabled{opacity:.3;cursor:default}
 .ctl #next{min-width:112px;background:var(--kaavi);color:#fff}
 #where{line-height:1.3;font-size:16px}
-.key{display:grid;gap:10px;margin-top:22px;padding:0;list-style:none}.key li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;align-items:center}
+.key{display:grid;gap:10px;margin-top:22px;padding:0;list-style:none}.key li{display:flex;gap:12px;align-items:center}.key svg{flex:none;width:30px;height:30px}
 @media(min-width:760px){.les{grid-template-columns:minmax(0,.82fr) minmax(0,1fr);gap:72px}.paper{padding:24px 28px}}
 </style>
 <section class="sec" id="lesson"><div class="w les">
@@ -115,14 +114,14 @@ s{text-decoration-thickness:2px}
     <h2><span class="ta" lang="ta">ஒரு கோலம் போட்டுப் பாருங்க</span><span class="en" lang="en">Try a page from the book</span></h2>
     <p><span class="ta" lang="ta">ஒவ்வொரு ஸ்டெப்லயும் புதுசா போட வேண்டிய கோடு மட்டும் டார்க்கா தெரியும். ஏற்கனவே போட்டது லைட்டா மாறிடும். அதனால குழப்பமே இல்ல.</span><span class="en" lang="en">Each step shows only the new part of the line. What you have already drawn turns pale, so you never lose your place.</span></p>
     <ul class="key">
-      <li><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="7" fill="#C47F12"/></svg><span><span class="ta" lang="ta">இங்க ஆரம்பிங்க</span><span class="en" lang="en">Start here</span></span></li>
-      <li><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="6.5" fill="#fff" stroke="#C47F12" stroke-width="3.4"/></svg><span><span class="ta" lang="ta">இங்கிருந்து கன்டினியூ பண்ணுங்க</span><span class="en" lang="en">Continue from here</span></span></li>
-      <li><svg viewBox="0 0 30 30"><path d="M6 7L25 15L6 23L11 15Z" fill="#C47F12"/></svg><span><span class="ta" lang="ta">இந்தப் பக்கம் போங்க</span><span class="en" lang="en">Go this way</span></span></li>
+      <li><svg width="30" height="30" viewBox="0 0 30 30"><circle cx="15" cy="15" r="7" fill="#C47F12"/></svg><span><span class="ta" lang="ta">இங்க ஆரம்பிங்க</span><span class="en" lang="en">Start here</span></span></li>
+      <li><svg width="30" height="30" viewBox="0 0 30 30"><circle cx="15" cy="15" r="6.5" fill="#fff" stroke="#C47F12" stroke-width="3.4"/></svg><span><span class="ta" lang="ta">இங்கிருந்து கன்டினியூ பண்ணுங்க</span><span class="en" lang="en">Continue from here</span></span></li>
+      <li><svg width="30" height="30" viewBox="0 0 30 30"><path d="M6 7L25 15L6 23L11 15Z" fill="#C47F12"/></svg><span><span class="ta" lang="ta">இந்தப் பக்கம் போங்க</span><span class="en" lang="en">Go this way</span></span></li>
     </ul>
   </div>
   <div class="paper">
     <div class="tabs" id="tabs"><button data-k="2-2"><span class="ta" lang="ta">ஈஸி</span><span class="en" lang="en">Easy</span></button><button data-k="4-4-4"><span class="ta" lang="ta">மீடியம்</span><span class="en" lang="en">Medium</span></button><button data-k="3-5-3-5-3"><span class="ta" lang="ta">கஷ்டம்</span><span class="en" lang="en">Hard</span></button></div>
-    <svg id="page" role="img" aria-labelledby="where"></svg>
+    <div class="sheet"><svg id="page" width="300" height="276" role="img" aria-labelledby="where"></svg></div>
     <div class="ctl"><button id="prev" aria-label="Previous step"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11.5 3L5.5 9l6 6"/></svg></button><div id="where" aria-live="polite"></div><button id="next"></button></div>
   </div>
 </div></section>
@@ -192,20 +191,33 @@ s{text-decoration-thickness:2px}
 </section>
 
 <style>
-.me{display:grid;gap:26px}
-.me p+p{margin-top:14px}.me p{max-width:58ch;font-size:18px}
-.how{list-style:none;padding:0;counter-reset:n;border-top:1px solid var(--rule);margin-top:26px}
+.me{display:grid;gap:28px;align-items:center}
+.tale p{font:400 21px/1.62 Tiro,"Noto Serif Tamil",serif;margin-top:16px;max-width:36ch}
+.note{position:relative;border-radius:4px 10px 10px 4px;background:#FFFFFB linear-gradient(90deg,transparent 33px,#E7A7A0 33px,#E7A7A0 34.5px,transparent 34.5px);box-shadow:0 20px 38px -22px rgba(90,26,19,.6),0 0 0 1px var(--rule);transform:rotate(-1.6deg);overflow:hidden}
+.note::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(transparent 0 27px,#C9DCE8 27px 28px)}
+.note svg{position:relative;display:block;width:100%;height:auto}
+.promise{margin-top:34px;padding-top:22px;border-top:1px solid var(--rule);display:grid;gap:10px 56px;font-size:17px}
+.howto{margin-top:clamp(48px,7vw,80px)}
+.how{list-style:none;padding:0;counter-reset:n;border-top:1px solid var(--rule);margin-top:22px}
 .how li{counter-increment:n;display:grid;grid-template-columns:44px minmax(0,1fr);padding:16px 0;border-bottom:1px solid var(--rule)}
 .how li::before{content:counter(n);font:400 30px/1.1 Tiro,serif;color:var(--kaavi)}
 .how b{font-weight:600}
-@media(min-width:760px){.me{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:80px}.how{margin-top:20px}}
+@media(min-width:760px){.me{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:72px}.tale p{font-size:22px}.promise{grid-template-columns:repeat(2,minmax(0,1fr))}.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 36px;border:0}.how li{border:0;border-top:1px solid var(--rule)}}
 </style>
-<section class="sec" id="maker"><div class="w me">
-  <div><h2><span class="ta" lang="ta">வணக்கம், நான் பிரபாகரன்</span><span class="en" lang="en">Vanakkam, I’m Prabakaran</span></h2>
-    <p style="margin-top:18px"><span class="ta" lang="ta">சென்னைல இருக்கேன். <span class="nb">iPhone-ல</span> <a href="https://apps.apple.com/app/id6808175644">Kolam app</a> பண்றது நான்தான். இந்த புக்ல இருக்கிற கோலம் எல்லாம் அந்த <span class="nb">app-ல</span> இருந்து வந்தது.</span><span class="en" lang="en">I live in Chennai and I make the <a href="https://apps.apple.com/app/id6808175644">Kolam app for iPhone</a>. The kolams in this book come from it.</span></p>
-    <p><span class="ta" lang="ta">ஒவ்வொரு கோலமும் ஒரே கோடு தான். ஆரம்பிச்ச இடத்துலயே வந்து முடியும், எல்லாப் புள்ளியையும் சுத்தி வரும். கோலம் எதுவும் AI போட்டது இல்ல.</span><span class="en" lang="en">Every kolam here is one unbroken line that ends where it began, with each pulli inside its own loop. The kolams are not made by AI.</span></p>
-    <p><span class="ta" lang="ta">PDF வரலையா? ஏதாவது ஸ்டெப் புரியலையா? எனக்கு மெயில் பண்ணுங்க: <a href="mailto:uxcurry@gmail.com">uxcurry@gmail.com</a></span><span class="en" lang="en">If your file doesn’t arrive or a step confuses you, write to me at <a href="mailto:uxcurry@gmail.com">uxcurry@gmail.com</a>.</span></p></div>
-  <div><h2><span class="ta" lang="ta">எப்படி வாங்குறது?</span><span class="en" lang="en">How buying works</span></h2>
+<section class="sec" id="maker"><div class="w">
+  <div class="me">
+    <div class="tale"><h2><span class="ta" lang="ta">வணக்கம்</span><span class="en" lang="en">Vanakkam</span></h2>
+      <p><span class="ta" lang="ta">மார்கழி ராத்திரில அம்மா நோட்டுல கோலம் போட்டுப் பார்ப்பாங்க. மறுநாள் காலைல அதுல ஒண்ணு எங்க வீட்டு வாசல்ல இருக்கும். நான் பக்கத்துல உட்கார்ந்து கலர் அடிப்பேன்.</span><span class="en" lang="en">Margazhi nights, amma would try kolam designs in a notebook. Next morning, one design outside our house. I sat beside her, colouring.</span></p>
+      <p><span class="ta" lang="ta">அப்புறம் வளர்ந்தேன். கோலம் “பொண்ணுங்க போடுறது”ன்னு சொன்னாங்க. நானும் விட்டுட்டேன்.</span><span class="en" lang="en">Then I grew up, heard kolam is “for women”, and stopped.</span></p>
+      <p><span class="ta" lang="ta">பல வருஷம் கழிச்சு, சென்னைல ஒரு தெருவுல பார்த்த ஒரு கோலம் எல்லாத்தையும் திரும்பக் கொண்டு வந்துச்சு.</span><span class="en" lang="en">Years later in Chennai, one kolam on a street brought everything back.</span></p>
+      <p><span class="ta" lang="ta">நான் மிஸ் பண்ணதையே செஞ்சேன். முதல்ல <a href="https://apps.apple.com/app/id6808175644">Kolam app</a>, இப்போ 100 சிக்கு கோலம், ஸ்டெப் பை ஸ்டெப். பாதில விட்டவங்களுக்கும், இதுவரைக்கும் ஆரம்பிக்காதவங்களுக்கும். 🌼</span><span class="en" lang="en">So I built what I missed: first the <a href="https://apps.apple.com/app/id6808175644">Kolam app</a>, now 100 sikku kolams step by step. For anyone who stopped, or never started. 🌼</span></p></div>
+    <div class="note" aria-hidden="true"><svg id="note" width="360" height="380" viewBox="0 0 360 380"></svg></div>
+  </div>
+  <div class="promise">
+    <p><span class="ta" lang="ta">ஒவ்வொரு கோலமும் ஒரே கோடு தான். ஆரம்பிச்ச இடத்துலயே வந்து முடியும். கோலம் எதுவும் AI போட்டது இல்ல.</span><span class="en" lang="en">Every kolam is one unbroken line that ends where it began. The kolams are not made by AI.</span></p>
+    <p><span class="ta" lang="ta">PDF வரலையா? ஏதாவது ஸ்டெப் புரியலையா? எனக்கு மெயில் பண்ணுங்க: <a href="mailto:uxcurry@gmail.com">uxcurry@gmail.com</a></span><span class="en" lang="en">If your file doesn’t arrive or a step confuses you, write to me: <a href="mailto:uxcurry@gmail.com">uxcurry@gmail.com</a></span></p>
+  </div>
+  <div class="howto"><h2><span class="ta" lang="ta">எப்படி வாங்குறது?</span><span class="en" lang="en">How buying works</span></h2>
     <ol class="how">
       <li><span><span class="ta" lang="ta"><b><span class="nb">Razorpay-ல</span> <span class="pnow">₹299</span> பே பண்ணுங்க.</b> <span class="nb">email-ஐ</span> சரியா போடுங்க, புக் அங்கதான் வரும்.</span><span class="en" lang="en"><b>Pay <span class="pnow">₹299</span> on Razorpay.</b> Enter your email carefully, the book goes there.</span></span></li>
       <li><span><span class="ta" lang="ta"><b>email பாருங்க.</b> பொதுவா சில மணி நேரத்துல PDF வந்துடும். <span class="nb">spam-லயும்</span> ஒரு தடவை பாருங்க.</span><span class="en" lang="en"><b>Check your email.</b> The PDF usually arrives within a few hours. Look in spam too.</span></span></li>
@@ -223,14 +235,14 @@ s{text-decoration-thickness:2px}
 .foot{border-top:1px solid var(--rule);margin-top:40px;padding:24px 0 100px;font-size:15.5px;display:flex;flex-wrap:wrap;gap:6px 28px}
 @media(min-width:760px){.fine{grid-template-columns:repeat(2,minmax(0,1fr))}.foot{padding-bottom:40px}}
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;align-items:center;gap:14px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--oxide);color:#FFF6EC;transform:translateY(110%);transition:transform .3s;visibility:hidden}
-.bar.on{transform:none;visibility:visible}.bar>span{flex:1;line-height:1.3;font-size:15px}.bar b{font-size:21px;color:var(--manjal)}.bar .buy{min-height:48px;padding:10px 20px;font-size:17px}
+.bar.on{transform:none;visibility:visible}.bar>span{flex:1;line-height:1.3;font-size:15px}.bar b{font-weight:600;color:var(--manjal)}.bar .buy{min-height:48px;padding:10px 20px;font-size:17px}
 @media(min-width:700px){.bar{display:none}}
 </style>
 <section class="last" id="buy"><div class="w">
   <h2><span class="ta" lang="ta">நாளைக்கு என்ன கோலம்?</span><span class="en" lang="en">What will you draw tomorrow?</span></h2>
   <p><span class="ta" lang="ta">100 கோலம் கைல இருந்தா யோசிக்கவே வேண்டாம்.</span><span class="en" lang="en">With 100 kolams on your phone, you will always have one ready.</span></p>
-  <div class="price"><s class="offer"><span class="vh">Regular price </span>₹499</s><b><span class="pnow">₹299</span></b><span class="offer"><span class="ta" lang="ta">ஜனவரி 16-ல இருந்து ₹499</span><span class="en" lang="en">₹499 from 16 January</span></span></div>
-  <a class="buy" id="buy2" href="https://rzp.io/rzp/ekHZ5Bqs"><span class="ta" lang="ta">புக் வாங்குங்க</span><span class="en" lang="en">Buy the ebook</span></a>
+  <p class="intro"><span class="ta" lang="ta">அறிமுக ஆஃபர் விலை</span><span class="en" lang="en">Introductory offer price</span></p>
+  <a class="buy" id="buy2" href="https://rzp.io/rzp/ekHZ5Bqs"><span class="ta" lang="ta"><span class="pnow">₹299</span>-க்கு புக் வாங்குங்க</span><span class="en" lang="en">Buy the ebook, <span class="pnow">₹299</span></span></a>
 </div></section>
 <div class="kaavi" role="presentation"></div>
 
@@ -245,7 +257,7 @@ s{text-decoration-thickness:2px}
   <footer class="foot"><span>Prabakaran Ravichandran, Chennai, India</span><a href="mailto:uxcurry@gmail.com">uxcurry@gmail.com</a><a href="https://www.instagram.com/getkolam.app/">Instagram @getkolam.app</a></footer>
 </div></section>
 </main>
-<div class="bar" id="bar"><span><s class="offer">₹499</s> <b><span class="pnow">₹299</span></b><br><span class="ta" lang="ta">100 கோலம், PDF புக்</span><span class="en" lang="en">100 kolams, PDF</span></span><a class="buy" href="https://rzp.io/rzp/ekHZ5Bqs"><span class="ta" lang="ta">வாங்குங்க</span><span class="en" lang="en">Buy</span></a></div>
+<div class="bar" id="bar"><span><span class="ta" lang="ta">100 கோலம், PDF புக்<br><b>அறிமுக ஆஃபர் விலை</b></span><span class="en" lang="en">100 kolams, PDF<br><b>Introductory offer price</b></span></span><a class="buy" href="https://rzp.io/rzp/ekHZ5Bqs"><span class="ta" lang="ta"><span class="pnow">₹299</span> வாங்குங்க</span><span class="en" lang="en">Buy, <span class="pnow">₹299</span></span></a></div>
 
 <script>
 {
@@ -253,9 +265,10 @@ const K={"2-2":{"dots":[[1,1],[3,1],[1,3],[3,3]],"path":"M0.500 1.500C0.224 1.22
 const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg',still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const probe=document.createElementNS(NS,'path'),line=document.createElementNS(NS,'path');
 
-/* ---- offer: ₹299 until the end of 15 January (India time), then the regular price shows by itself ---- */
-const OFFER={now:299,regular:499,ends:'2027-01-15T23:59:59+05:30'};
-if(Date.now()>new Date(OFFER.ends)){document.querySelectorAll('.offer').forEach(e=>e.remove());document.querySelectorAll('.pnow').forEach(e=>e.textContent='₹'+OFFER.regular);document.querySelectorAll('.each').forEach(e=>e.textContent=Math.round(OFFER.regular/100))}
+/* ---- price: when you raise it, change this number and your Razorpay link. INTRO=false hides "introductory offer price" ---- */
+const PRICE=299,INTRO=true;
+document.querySelectorAll('.pnow').forEach(e=>e.textContent='₹'+PRICE);document.querySelectorAll('.each').forEach(e=>e.textContent=Math.round(PRICE/100));
+if(!INTRO)document.querySelectorAll('.intro,.bar b').forEach(e=>e.remove());
 let lang=document.documentElement.lang;const say=(ta,en)=>lang==='en'?en:ta;
 const setLang=l=>{lang=document.documentElement.lang=l;for(const b of $('lang').children)b.setAttribute('aria-pressed',b.dataset.l===l);lesson()};
 $('lang').onclick=e=>{const b=e.target.closest('button');if(b){try{localStorage.setItem('kolam-lang',b.dataset.l)}catch(x){}setLang(b.dataset.l)}};
@@ -309,6 +322,12 @@ function lesson(anim){
 $('next').onclick=()=>{st=(st+1)%K[kn].steps.length;lesson(true)};$('prev').onclick=()=>{st=Math.max(0,st-1);lesson()};
 $('tabs').onclick=e=>{const t=e.target.closest('button');if(t){kn=t.dataset.k;st=1;lesson(true)}};
 kn='4-4-4';st=3;setLang(lang);
+
+/* ---- the notebook: a pen kolam, half coloured in ---- */
+{const k=K['3-5-3-5-3'],[x0,y0,x1,y1]=k.box,s=286/(x1-x0),C=['#E4572E','#F2B233','#2E8B57','#D6408A','#2F7FB5'];
+$('note').innerHTML='<defs>'+C.map((c,i)=>`<pattern id="p${i}" width="4.6" height="4.6" patternUnits="userSpaceOnUse" patternTransform="rotate(${38+i*9})"><path d="M0 2.3H4.6" stroke="${c}" stroke-width="3.1" stroke-opacity=".78"/></pattern>`).join('')+'</defs>'
+ +k.dots.map(([x,y],i)=>i<13?`<ellipse cx="${200+(x-(x0+x1)/2)*s+(i%3-1)*1.4}" cy="${190+(y-(y0+y1)/2)*s+(i%2)*1.6}" rx="${s*.66}" ry="${s*.6}" transform="rotate(${i*23%40-20} ${200+(x-(x0+x1)/2)*s} ${190+(y-(y0+y1)/2)*s})" fill="url(#p${(y*2+Math.abs(x-(x0+x1)/2))%5|0})"/>`:'').join('')
+ +`<g transform="translate(${200-(x0+x1)/2*s} ${190-(y0+y1)/2*s}) scale(${s})"><path d="${k.path}" fill="none" stroke="#23407A" stroke-width=".1" stroke-linejoin="round"/>`+k.dots.map(d=>`<circle cx="${d[0]}" cy="${d[1]}" r=".12" fill="#23407A"/>`).join('')+'</g>';}
 
 /* ---- 3. stickers, and the buy bar on phones ---- */
 $('stk').innerHTML=[['kaalai-vanakkam','காலை வணக்கம்'],['iniya-margazhi','இனிய மார்கழி'],['pongal-vaazhthukkal','பொங்கல் வாழ்த்துகள்'],['nandri','நன்றி'],['garland','Teal kolam'],['star','Yellow kolam'],['grand','Green kolam'],['two-dots','Red kolam']]
